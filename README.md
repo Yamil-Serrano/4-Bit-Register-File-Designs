@@ -13,6 +13,8 @@ architectures: a minimalist split-read design using
 using 74HC153 multiplexers. Together, they show how
 architectural decisions directly affect hardware
 complexity, wiring density, and instruction freedom.
+ All designs in this repository can be explored interactively in CircuitVerse: 
+ [4-Bit Register File Designs](https://circuitverse.org/users/292592/projects/4-bit-register-file-designs)
 
 # Minimalist 4-Bit Register File (RB1574B – Split Read Architecture)
 
